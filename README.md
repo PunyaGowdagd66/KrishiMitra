@@ -1,11 +1,39 @@
-<div align="center">
+# KrishiMitra – AI Smart Farming Assistant
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+KrishiMitra is an AI-powered smart farming advisory platform designed for Indian farmers. It combines multi-agent agricultural intelligence, Retrieval-Augmented Generation (RAG) over ICAR/government guidelines, IBM Granite via watsonx.ai, multimodal pest & soil analysis, weather intelligence, and APMC/eNAM market insights.
 
-  <h1>Built with AI Studio</h2>
+## Key Capabilities
+- **Multi-Agent Coordinator**: Orchestrates 4 specialist agents (Crop Advisory, Weather & Irrigation, Pest & Disease, Market Insights) with conflict resolution and execution logging.
+- **IBM Granite & watsonx.ai**: Official IAM + watsonx.ai text generation integration with explicit **DEMO MODE** fallback when credentials are unconfigured.
+- **RAG Knowledge Base**: Admin ingestion of PDF/DOCX/TXT agricultural advisories with chunking, vector embeddings, deduplication, and source citations.
+- **Crop Pest & Disease Detection**: Camera/file image upload routed to configured vision AI with safe IPM recommendations and KVK expert-review workflow.
+- **Weather, Soil & Market Intelligence**: Configurable OpenWeather/Open-Meteo and eNAM/Agmarknet adapters (clearly marking sample data when live keys are absent), plus INR (`₹`) revenue & ROI calculator.
+- **Multilingual Ready**: English, Hindi, Kannada, Tamil, Telugu, and Marathi advisory output selection.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Quick Start (Local Full-Stack Preview)
+```bash
+npm install
+npm run dev
+# Opens on http://localhost:3000
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Quick Start (Docker Compose + PostgreSQL pgvector + FastAPI)
+```bash
+cp .env.example .env
+docker compose up --build
+```
 
-</div>
+## Running Tests
+```bash
+# TypeScript backend unit tests (RAG, Multi-Agent, Revenue, Security)
+npm test
+
+# Python core unit tests
+python3 -m unittest backend/tests/test_core.py
+```
+
+## Documentation
+- [Architecture](docs/architecture.md)
+- [Database Schema](docs/database-schema.md)
+- [REST API Documentation](docs/api-documentation.md)
+- [IBM Cloud Deployment Guide](docs/deployment-guide.md)

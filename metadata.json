@@ -1,0 +1,6 @@
+{
+  "name": "KrishiMitra – AI Smart Farming Assistant",
+  "description": "AI-powered smart farming advisory platform for Indian farmers with IBM Granite & watsonx.ai multi-agent orchestration, RAG knowledge retrieval, crop pest analysis, weather & soil intelligence, and mandi market insights.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
